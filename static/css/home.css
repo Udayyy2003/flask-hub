@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: #333;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+/* Header */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    color: #fff;
+}
+
+.header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.header p {
+    max-width: 760px;
+    margin: auto;
+    font-size: 1.15rem;
+    line-height: 1.8;
+    opacity: 0.95;
+}
+
+/* Cards */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+    gap: 40px; /* space between cards */
+    padding: 50px 80px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.card {
+    background: #fff;
+    padding: 35px 30px;
+    border-radius: 22px;
+    text-align: center;
+    min-height: 280px;        /* equal height cards */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+    transition: all 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin-bottom: 12px;
+}
+
+
+.card p {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+    align-self: center;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 18px rgba(102, 126, 234, 0.4);
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(118, 75, 162, 0.5);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    color: #eee;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr); /* 2 per row on tablets */
+        padding: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr; /* 1 per row on mobile */
+        padding: 20px;
+    }
+}
+
+.card:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 28px 55px rgba(0, 0, 0, 0.28);
+}
+

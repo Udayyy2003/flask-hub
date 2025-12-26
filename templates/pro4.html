@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project 4</title>
+</head>
+<link rel="stylesheet" href="static/css/guess.css">
+<body style="background-color: black; color: white;">
+
+    <div id="container">
+        <h1> Number Guessing Game </h1>
+    <p>Try and guess a random number between 1 to 100</p>
+    <p>you have 10 attempts to guess the right number </p>
+    <br>
+    <form class="form">
+        <label2 for="guessField" id="guess">Guess a number</label>
+            <input type="text" id="guessField" class="guessField">
+            <input type="submit" value="submit guess" id="sbmit" class="guess submit">
+            
+    </form>
+    <div class="result">
+        <p>previous guesses: <span class="guesses"></span></p>
+        <p>remaining guesses: <span class="remained">10</span></p>
+        <p class="lowhigh"></p>
+    </div>
+    </div>
+</body>
+<script src="{{ url_for('static', filename='js/guess.js') }}"></script>
+
+</html>

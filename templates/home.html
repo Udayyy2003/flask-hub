@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask Mini Projects Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Flask Mini Projects Hub</h1>
+        <p>
+            This Flask-based project showcases multiple mini web applications
+            created using <strong>Python, Flask, HTML, CSS, and JavaScript</strong>.
+            Click on any project below to explore its functionality.
+        </p>
+    </header>
+
+    <main class="container">
+
+        <div class="card">
+            <h2>Project 1</h2>
+            <p>Clicking a button changes the background or element colors dynamically.</p>
+            <a href="{{ url_for('pro1') }}" class="btn">Open Project</a>
+        </div>
+
+        <div class="card">
+            <h2>Project 2</h2>
+            <p>Calculates BMI based on height and weight and displays the health category.  </p>
+            <a href="{{ url_for('pro2') }}" class="btn">Open Project</a>
+        </div>
+
+        <div class="card">
+            <h2>Project 3</h2>
+            <p>Shows the current time and updates every second.</p>
+            <a href="{{ url_for('pro3') }}" class="btn">Open Project</a>
+        </div>
+
+        <div class="card">
+            <h2>Project 4</h2>
+            <p>The user guesses a number, and the app tells whether the guess is correct, too high, or too low.</p>
+            <a href="{{ url_for('pro4') }}" class="btn">Open Project</a>
+        </div>
+
+        <div class="card">
+            <h2>Project 5</h2>
+            <p>Displays which key the user presses on the keyboard.</p>
+            <a href="{{ url_for('pro5') }}" class="btn">Open Project</a>
+        </div>
+
+        <div class="card">
+            <h2>Project 6</h2>
+            <p>Color Changing Game which change the background color by clicking the start and stop buttons.</p>
+            <a href="{{ url_for('pro6') }}" class="btn">Open Project</a>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Flask Mini Projects | Created by Uday Patel for Learning & Practice</p>
+    </footer>
+
+</body>
+</html>
